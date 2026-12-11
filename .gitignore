@@ -1,0 +1,42 @@
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Log Files
+logs/
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary Files
+*.tmp
+*.bak
