@@ -61,6 +61,10 @@ python -m src.pipelines.training_pipeline
 
 The dataset file is required to train. The checked-in model and preprocessor can be used to run predictions without training again.
 
+## Deploy to Render
+
+The repository includes `render.yaml`, which configures a free Python web service on the `main` branch. Create a Blueprint in the Render dashboard and connect this GitHub repository; Render reads the Blueprint to install dependencies, run Gunicorn, and health-check the home page. The `.python-version` file pins the deployment runtime to Python 3.11.18, which supports the versions used to serialize the checked-in model.
+
 ## Project structure
 
 ```text

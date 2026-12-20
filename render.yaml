@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: diamond-price-prediction-prashant
+    runtime: python
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /
+    autoDeploy: true
