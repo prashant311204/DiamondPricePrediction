@@ -3,7 +3,6 @@
 A Flask web app that estimates a diamond's price from its carat weight, measurements, cut, color, and clarity. The project includes a trained machine learning model and preprocessing pipeline.
 
 **Author:** Prashant Kumar Puri  
-**GitHub branch:** `main`  
 **Live app:** [diamond-price-prediction-prashant.onrender.com](https://diamond-price-prediction-prashant.onrender.com/)
 
 ## Features
